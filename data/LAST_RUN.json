@@ -1,10 +1,10 @@
 {
-  "run_id": "49759516307",
-  "run_number": 342,
+  "run_id": "49899325937",
+  "run_number": 343,
   "run_attempt": 1,
   "sha": "a8d99ecab49edd857a675f05b85ab95cf0885911",
-  "timestamp": "2026-12-16T09:18:06Z",
+  "timestamp": "2026-12-16T20:51:38Z",
   "workflow": "daily-fetch",
   "latency_sla_passed": true,
-  "latency_soft_miss": true
+  "latency_soft_miss": false
 }
